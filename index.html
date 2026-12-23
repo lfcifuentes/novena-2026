@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novena de Navidad 2026</title>
+<meta name="claude:search" content="Versión digital y accesible de la Novena de Navidad 2026, para rezar en familia del 16 al 24 de diciembre. Letra grande que se puede agrandar, modo de alto contraste, lectura en voz alta y un selector para ver la consideración de cada día. Incluye oraciones, gozos, villancicos y el calendario litúrgico 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121a17);--ink:light-dark(#1b1b1b,#f3f1ec);--soft:light-dark(#4a4a4a,#c9c6bf);--pine:light-dark(#0f3d2e,#0b2a20);--red:light-dark(#a8102a,#ff7a8c);--card:light-dark(#f4f1ea,#1c2622);--line:light-dark(#d8d2c4,#33413b);--fs:20px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root.hc{--bg:#000;--ink:#fff;--soft:#fff;--pine:#000;--red:#ffe14d;--card:#000;--line:#fff;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:var(--fs);scroll-padding-top:9rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+:root.amplio body{line-height:2.1;letter-spacing:.02em;word-spacing:.1em}
+h1,h2,h3{line-height:1.15;margin:0 0 .6em}
+h2{font-size:1.6rem;color:var(--red)}h3{font-size:1.2rem}
+p{margin:0 0 1em}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1rem}
+.nota{color:var(--soft);font-style:italic}
+button{font:inherit;font-size:.9rem;min-height:44px;min-width:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:.3rem .8rem}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--bg)}
+section.blk{padding:2rem 0;border-top:2px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.hero{background:var(--pine);color:#fff;padding:1.5rem 0 1.8rem}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center}
+.hero h1{font-size:clamp(2rem,7vw,2.6rem);margin:.2rem 0 .4rem}
+.hero p{margin:0;font-size:1.05rem;color:#f6e7c8}
+.hero small{display:block;font-size:.8rem;color:#cfe3da;margin-bottom:.2rem}
+.hero svg{width:clamp(90px,24vw,150px);height:auto}
+:root.hc .hero{border-bottom:2px solid #fff}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <small>Arquidiócesis de Cali · versión de lectura accesible</small>
+      <h1>Novena de Navidad 2026</h1>
+      <p>¡En Jesús nace la esperanza que nos une!</p>
+    </div>
+    <svg viewBox="0 0 120 120" role="img" aria-label="Dibujo de un pesebre bajo una estrella">
+      <path d="M60 6l5 13 13 1-10 8 4 13-12-7-12 7 4-13-10-8 13-1z" fill="#ffd45c"/>
+      <path d="M60 30v14" stroke="#ffd45c" stroke-width="2" opacity=".7"/>
+      <path d="M14 112V70l46-28 46 28v42z" fill="#7a4a24"/>
+      <path d="M8 74l52-34 52 34" fill="none" stroke="#c98a4b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M30 112V82h60v30z" fill="#3a220f"/>
+      <ellipse cx="60" cy="104" rx="16" ry="6" fill="#e2b35d"/>
+      <circle cx="60" cy="97" r="5" fill="#f6d9b5"/>
+      <circle cx="42" cy="88" r="5" fill="#6aa0d8"/><path d="M35 112c0-14 3-20 7-20s7 6 7 20z" fill="#6aa0d8"/>
+      <circle cx="78" cy="88" r="5" fill="#a77b4f"/><path d="M71 112c0-14 3-20 7-20s7 6 7 20z" fill="#a77b4f"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding:.5rem 0}
+.tools{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.tools .lbl{font-size:.8rem;color:var(--soft);margin-right:.2rem}
+.nav{display:flex;gap:.4rem;overflow-x:auto;padding-top:.5rem;scrollbar-width:thin}
+.nav a{flex:none;font-size:.85rem;color:var(--ink);text-decoration:none;border:2px solid var(--line);border-radius:999px;padding:.35rem .8rem;min-height:44px;display:flex;align-items:center}
+</style>
+<div class="bar" role="region" aria-label="Opciones de lectura">
+  <div class="wrap">
+    <div class="tools">
+      <span class="lbl" id="lblTam">Letra</span>
+      <button id="menos" aria-label="Letra más pequeña">A−</button>
+      <button id="mas" aria-label="Letra más grande" style="font-size:1.1rem">A+</button>
+      <button id="contraste" aria-pressed="false">Alto contraste</button>
+      <button id="espacio" aria-pressed="false">Más espacio</button>
+      <button id="callar" hidden>■ Detener voz</button>
+    </div>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#como">Cómo rezar</a><a href="#inicial">Oración inicial</a><a href="#dias">Día de hoy</a><a href="#maria">María</a><a href="#jose">José</a><a href="#gozos">Gozos</a><a href="#nino">Niño Jesús</a><a href="#villancicos">Villancicos</a><a href="#basicas">Padrenuestro…</a><a href="#prologo">Prólogo</a><a href="#calendario">Año 2027</a>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+<style>
+.pasos{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.6rem;align-items:center}
+.pasos li::before{content:counter(p);width:2.2rem;height:2.2rem;border-radius:50%;background:var(--red);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.pasos a{color:var(--ink)}
+.leer{float:right;margin:0 0 .5rem .5rem;font-size:.8rem}
+.rubrica{color:var(--red);font-style:italic;font-weight:700}
+</style>
+<section class="blk" id="como" style="border-top:0">
+  <h2>Cómo rezar cada noche</h2>
+  <p>Toca cada paso para ir directo a esa parte. Con los botones de arriba puedes agrandar la letra o poner alto contraste; se guardan para la próxima vez.</p>
+  <ol class="pasos">
+    <li><a href="#inicial">Oración para todos los días</a></li>
+    <li><a href="#dias">Lectura y consideración del día</a></li>
+    <li><a href="#maria">Oración a la Santísima Virgen</a></li>
+    <li><a href="#jose">Oración a San José</a></li>
+    <li><a href="#gozos">Gozos</a></li>
+    <li><a href="#nino">Oración al Niño Jesús</a></li>
+    <li><a href="#villancicos">Villancicos</a></li>
+  </ol>
+</section>
+
+<section class="blk" id="inicial" data-voz>
+  <h2>Oración para todos los días</h2>
+  <p>Benignísimo Dios de infinita caridad, que tanto amaste a los hombres, que les diste en tu Hijo la mejor prenda de tu amor para que hecho hombre en las entrañas de una virgen, naciera en un pesebre para nuestra salud y remedio; yo, en nombre de todos los mortales, te doy infinitas gracias por tan soberano beneficio.</p>
+  <p>En retorno de él te ofrezco la pobreza, humildad y demás virtudes de tu hijo humanado, suplicándote por sus divinos méritos, por las incomodidades con que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongas nuestros corazones con humildad profunda, con amor encendido, con tal desprecio de todo lo terreno, para que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén.</p>
+  <p class="rubrica">(Se reza tres veces <a href="#basicas">Gloria al Padre</a>)</p>
+</section>
+
+<style>
+.dias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin-bottom:1.5rem}
+.dias button{display:flex;flex-direction:column;align-items:center;line-height:1.2;padding:.45rem .2rem}
+.dias b{font-size:1.1rem}.dias span{font-size:.72rem}
+.dia[hidden]{display:none}
+.dia h3{font-size:1.35rem}
+.dia .fecha{color:var(--soft);font-size:.9rem;margin:-.3rem 0 1rem}
+.lectura{background:var(--card);border-left:5px solid var(--red);padding:1rem;border-radius:0 10px 10px 0;margin-bottom:1.2rem}
+.lectura p:last-child{margin:0}
+.lectura .tit{font-weight:700;margin-bottom:.4rem}
+.cons-t{font-weight:700;color:var(--red)}
+</style>
+<section class="blk" id="dias">
+  <h2>Lectura y consideración del día</h2>
+  <p class="nota" id="hoyTxt">Elige el día de la novena:</p>
+  <div class="dias" role="group" aria-label="Días de la novena" id="selDias">
+    <button data-d="1" aria-pressed="false"><b>Día 1</b><span>mié 16</span></button>
+    <button data-d="2" aria-pressed="false"><b>Día 2</b><span>jue 17</span></button>
+    <button data-d="3" aria-pressed="false"><b>Día 3</b><span>vie 18</span></button>
+    <button data-d="4" aria-pressed="false"><b>Día 4</b><span>sáb 19</span></button>
+    <button data-d="5" aria-pressed="false"><b>Día 5</b><span>dom 20</span></button>
+    <button data-d="6" aria-pressed="false"><b>Día 6</b><span>lun 21</span></button>
+    <button data-d="7" aria-pressed="false"><b>Día 7</b><span>mar 22</span></button>
+    <button data-d="8" aria-pressed="false"><b>Día 8</b><span>mié 23</span></button>
+    <button data-d="9" aria-pressed="false"><b>Día 9</b><span>jue 24</span></button>
+  </div>
+
+  <article class="dia" id="dia-1" data-voz>
+    <h3>Día primero</h3>
+    <p class="fecha">Miércoles 16 de diciembre</p>
+    <p><strong>10 de agosto, 7:34 de la mañana:</strong> Bendito sea Dios; Señor, apiádate de nosotros; para, para, para por Dios; ten misericordia Señor de nosotros; sálvanos, Señor.</p>
+    <div class="lectura"><p class="tit">Lectura del Salmo 46 (45)</p><p>“Dios es nuestro refugio y nuestra fuerza, poderoso defensor en el peligro; por eso no tememos, aunque tiemble la tierra y los montes se desplomen en el mar”. Palabra de Dios.</p></div>
+    <p><span class="cons-t">Consideración:</span> El miedo es una emoción que nos sobrepasa, se activa ante una amenaza, ante lo que desconocemos, el ruido que produjo la tierra, nuestros gritos de terror, el desplome ante nuestros ojos de edificios como si fueran de papel nos quedará marcado por muchos años. Nos sentimos chiquitos, indefensos, en peligro de muerte. En la Biblia el paso del miedo a la confianza llega después de una invitación a no temer pronunciada por el mismo Dios: “Yo soy el Dios de tu padre Abrahán; no temas, porque yo estoy contigo” (le dice al patriarca Isaac). “No se asusten ni les tengan miedo (…) el Señor, su Dios, combatirá por ustedes, como hizo ante sus propios ojos en Egipto” (Deuteronomio 1, 29-30). “Porque yo, el Señor, tu Dios, te tomo por tu diestra y te digo: No temas, yo mismo te auxilio” (Isaías 41, 13). Y en el Nuevo Testamento, ante el miedo de Pedro que se hunde en las aguas y grita a Jesús: “Señor, sálvame. Enseguida Jesús extendió la mano, lo agarró y le dijo: Hombre de poca fe ¿Por qué has dudado?” (Mateo 14, 30-31). Y así varios ejemplos.</p>
+    <p>La Palabra divina alienta a tener valor y permite que se supere el desconcierto, ofreciendo una garantía, una presencia, la fe es victoria sobre el miedo: “El Señor es mi luz y mi salvación, ¿a quién temeré?”. Después de calmar la tempestad, los discípulos decían entre ellos: “¿Quién es este que da órdenes incluso al viento y al agua y lo obedecen?” (Lucas 8, 25).</p>
+    <p>En clima de oración y reflexión respetuosa, sin caer en meras anécdotas, preguntémonos: ¿Cómo lo viví?, ¿Qué me enseñó?, ¿Cómo leí desde la fe este brutal acontecimiento?</p>
+    <p class="rubrica">(Se comparten brevemente estas preguntas, se hace un momento de silencio por todas las víctimas y luego siguen las oraciones y gozos propios de cada día).</p>
+  </article>
+
+  <article class="dia" id="dia-2" data-voz>
+    <h3>Día segundo · Los cimientos de la tierra</h3>
+    <p class="fecha">Jueves 17 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Génesis 1, 1-5</p><p>“Al principio creó Dios el cielo y la tierra. La tierra era un caos informe; sobre la faz del abismo, la tiniebla. Y el aliento de Dios se cernía sobre la faz de las aguas. Dijo Dios: Que exista la luz. Y la luz existió. Vio Dios que la luz era buena; y separó Dios la luz de la tiniebla: llamó Dios a la luz “día”, y a la tiniebla “noche”. Pasó una tarde, pasó una mañana: el día primero”. Palabra de Dios.</p></div>
+    <p><span class="cons-t">Consideración:</span> La gran enseñanza bíblica sobre la creación afirma que ésta es la instauración de un orden: de Dios es el día y la noche, él puso la luna y el sol, él trazó los linderos del universo, formó el verano y el invierno. Pero la creación no es solamente el gran regalo divino, la creación es también un misterio irresoluble para toda persona: “¿Dónde estabas cuando cimenté la tierra? Dímelo, si es que sabes tanto…” le dice Dios al atormentado Job (Job 38, 4).</p>
+    <p>La dimensión oscura de lo creado (catástrofes naturales, desbordamiento de ríos, terremotos, etc.) coincide con la libertad misma de los seres vivos que lo habitan. La desproporción entre Dios y las creaturas señala los grandes límites que no queremos aceptar: nuestra fragilidad, nuestro desconocimiento del “todo” en su conjunto, no tenemos el conocimiento de Dios, “mis planes no son sus planes, sus caminos no son mis caminos, dice el Señor” (Isaías 55, 8). Por eso en la Biblia el pecado principal es “querer ser como Dios, versados en el bien y en el mal” (Génesis 3, 5). El reconocimiento de los propios límites es una señal de fe. El grito es el modo extremo de toda pregunta, el grito acompaña nuestras duras experiencias de la vida, desde el nacer hasta el morir.</p>
+    <p>Ante la cuchilla del sufrimiento, al igual que el justo Job, gritamos porque las palabras de la teología se ven forzadas a callar, no hay ninguna justificación moral ante el dolor y el sufrimiento. Gritar en la Biblia significa también, orar, clamar a Dios, interrogar a Dios, llamarlo en la angustia y en el dolor. Pues eso fue lo que hicimos el 10 de agosto y los demás días: gritar, clamar, llorar, interrogar a Dios, no son expresiones desesperadas, son precisamente expresiones de nuestra fe que en medio del dolor nos sostiene y nos impide caer en la desesperación. También creemos con la Biblia que la verdad de la creación se cumple con la derrota de la muerte por medio de Jesucristo: “Cristo tiene que reinar hasta poner todos sus enemigos bajo sus pies; y el último enemigo en ser destruido será la muerte” (1 Corintios 15, 25-26).</p>
+    <p class="rubrica">(Se hace un momento de silencio o se comparten algunas reflexiones sobre esta consideración y se continúa con las oraciones y los gozos).</p>
+  </article>
+
+  <article class="dia" id="dia-3" data-voz>
+    <h3>Día tercero · Solidaridad en el dolor</h3>
+    <p class="fecha">Viernes 18 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura de la carta de San Pablo a los Efesios</p><p>“No se inquieten por nada, al contrario, en cualquier situación presenten sus peticiones a Dios orando, suplicando y dando gracias. Y que la paz de Dios, que supera todo lo que el hombre pueda pensar, custodie sus corazones y sus pensamientos por medio de Cristo Jesús” (4, 6-7). Palabra de Dios.</p></div>
+    <p><span class="cons-t">Consideración:</span> ¿Cómo vivir el dolor, la pérdida de vidas humanas y de pertenencias propias, los vacíos que ha dejado este terremoto? La palabra clave en este tercer día de la Novena de Navidad es solidaridad. La vivimos y la sentimos todos: Los jóvenes se volcaron a los sitios más golpeados y como voluntarios removieron escombros, los mayores se consolaban mutuamente, en las parroquias, los centros de acopio para alimentos y otras ayudas se desbordaron en generosidad (el Banco de Alimentos de la Arquidiócesis recogió toneladas, así como suena, en ayudas que luego compartió con los diferentes pueblos del Valle más impactados por el terremoto).</p>
+    <p>El cardenal Luis José Rueda, arzobispo de Bogotá, viajó junto con otros cuatro obispos y ochenta sacerdotes de la Arquidiócesis de Bogotá a las zonas más afectadas en el Valle del Cauca con el propósito de reconstruir la esperanza. Fueron algo así como “los primeros auxilios espirituales”: estar al lado de los que sufrieron, confortar, consolar, compartir en la dura prueba. Decía el cardenal de Bogotá en esa visita a los pueblos del Valle que “hay momentos en los que las palabras resultan insuficientes. El lenguaje adecuado es otro: es el lenguaje del abrazo, de la ternura, el lenguaje de la escucha. También es el lenguaje del silencio respetuoso ante el dolor ajeno y de una presencia que no pretende ofrecer respuestas fáciles”. Todos: voluntarios, autoridades civiles, instituciones diversas, nacionales y extranjeras, se han volcado en una gran solidaridad, signo claro y patente de humanidad unida en el dolor.</p>
+    <p>Todos esos signos solidarios son muestra clara de dos pasajes bíblicos muy profundos: El del buen samaritano narrado en el Evangelio de Lucas 10, 25-37 y la actitud de Jesús ante la muerte de su amigo Lázaro en Juan capítulo 11, allí “Jesús lloró” a su amigo, signo de su gran amor y amistad por esa familia. No son pasajes románticos del Evangelio, son valores y actitudes sinceras, señal de una fe que no se queda en meras palabras.</p>
+    <p class="rubrica">(En silencio demos gracias a Dios y a tantas personas que en esos momentos de dolor y todavía hoy, mes de diciembre, continúan siendo solidarias en medio del sufrimiento).</p>
+  </article>
+
+  <article class="dia" id="dia-4" data-voz>
+    <h3>Día cuarto · Un anuncio de salvación</h3>
+    <p class="fecha">Sábado 19 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Evangelio según san Lucas</p><p>“En tiempo de Herodes, rey de Judea, había un sacerdote llamado Zacarías, del grupo sacerdotal de Abías, casado con una mujer descendiente de Aarón llamada Isabel. Los dos eran justos a los ojos de Dios, y llevaban una vida intachable, de acuerdo con todos los mandamientos y preceptos del Señor. Sin embargo, no tenían hijos, porque Isabel era estéril y ambos de edad avanzada… Entonces se le apareció un ángel del Señor, de pie, a la derecha del altar. Cuando Zacarías lo vio, se estremeció y se llenó de temor. Pero el ángel le dijo: No temas, Zacarías, porque tu oración fue escuchada. Tu mujer, Isabel, te dará un hijo al que le pondrás el nombre de Juan (…) él preparará para el Señor un pueblo bien dispuesto” (1, 5-7.11-13.18). Palabra del Señor.</p></div>
+    <p><span class="cons-t">Consideración:</span> Ya en este cuarto día de la Novena empezamos a dirigir la mirada al centro de nuestra fe: <strong>Jesús de Nazaret, el hijo de Dios que entra en nuestra historia y camina a nuestro lado en todas las circunstancias de la vida.</strong> Concentrémonos en el pesebre, allí están los personajes principales, actores del plan de Dios, un plan de salvación. Nos ayuda el Evangelio de san Lucas. En los dos primeros capítulos llamados con razón Evangelio de la Infancia, se nos narra un gran anuncio, una buena noticia.</p>
+    <p>Los personajes claves son dos niños: Juan Bautista y Jesús de Nazaret. Entran también en escena unas mujeres: Isabel, madre de Juan Bautista, María, madre de Jesús, la profetisa Ana. Y unos varones: Zacarías, unos pastores, Simeón “que esperaba el consuelo de Israel y el Espíritu Santo estaba sobre él. El Espíritu Santo le había revelado que no moriría antes de ver al Mesías del Señor” (Lucas 2, 25-26). La mayoría de estos personajes los tenemos en las figuras del pesebre con excepción de Juan Bautista, Zacarías e Isabel, Simeón y Ana que quedan como en la sombra, como escondidos, conscientes ellos de que ha llegado la plenitud de los tiempos y discretamente se retiran para dar paso al “Dios entre nosotros”.</p>
+    <p>En este cuarto día de la Novena retengamos lo siguiente: Juan Bautista tiene una misión: “convertirá a muchos israelitas al Señor su Dios”. Juan llevará a cabo la misión principal de un profeta: convertir al pueblo, que, como el hijo pródigo, ha abandonado a Dios. Dios desea el regreso de sus hijos: “Vuelvan a mí, yo volveré a ustedes, dice el Señor Todopoderoso” (Zacarías 1, 3; Malaquías 3, 7). Y, además, Juan Bautista irá delante, será precursor, señalará al Mesías: “he ahí el cordero de Dios, que quita el pecado del mundo” (Juan 1, 29). Un momento de silencio para contemplar estos personajes del pesebre y pedirle a Dios el don de la conversión.</p>
+    <p class="rubrica">(Siguen las oraciones propias y los gozos de la Novena).</p>
+  </article>
+
+  <article class="dia" id="dia-5" data-voz>
+    <h3>Día quinto · Alégrate, llena de gracia, el Señor está contigo</h3>
+    <p class="fecha">Domingo 20 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Evangelio según san Lucas</p><p>“En el sexto mes, Dios envió al ángel Gabriel a una ciudad de Galilea llamada Nazaret, a una virgen comprometida para casarse con un hombre llamado José, de la descendencia de David. El nombre de la virgen era María. El ángel entró a donde estaba ella y le dijo: Alégrate, llena de gracia, el Señor está contigo. Ella se sorprendió al oír estas palabras y reflexionaba qué significaría aquel saludo. El ángel le dijo: No temas, María, porque Dios te ha mirado favorablemente. Concebirás y darás a luz un hijo, al que le pondrás el nombre de Jesús. Este será grande, será llamado Hijo del Altísimo, y el Señor Dios le dará el trono de David, su padre; reinará para siempre sobre la casa de Jacob y su Reino no tendrá fin” (1, 26-33). Palabra del Señor.</p></div>
+    <p><span class="cons-t">Consideración:</span> En este día de la Novena escuchamos <strong>el gran anuncio de salvación para toda la humanidad.</strong> El Evangelio de san Lucas no da el significado del nombre del niño, pero sí lo hace el Evangelio de san Mateo: Se llamará Jesús “porque él salvará a su pueblo de sus pecados” (1, 21).</p>
+    <p>La idea clave en este pasaje y en este día de la Novena está en el nombre de Jesús: <strong>nos salva de todo mal, nos libra del pecado que aparta de Dios y de los demás, nos salva de la muerte definitiva que es perdición.</strong> Esa salvación es universal: “Dios quiere que todas las personas se salven y lleguen a conocer la verdad” (1 Timoteo 2, 4). Es una salvación totalmente gratuita, por misericordia y amor, no por mérito de obras.</p>
+    <p>El gran anuncio que escuchamos en este día de la Novena nos presenta a María de Nazaret como “la llena de gracia”, la que ha recibido un gran favor de parte de Dios. María no duda, como Zacarías, pero pregunta cómo sucederá, dado que ella es virgen y, aunque está comprometida en matrimonio con José, todavía no vivían juntos. El ángel le señala la acción de Dios: “El Espíritu Santo descenderá sobre ti (…)”. María muestra entonces su total entrega y se llama a sí misma “servidora del Señor” (1, 38); María acepta sin condiciones la misión del Señor, el Sí de ella prepara el camino de Jesús; le abre las puertas para que pueda entrar en la historia humana. Por eso otro de los nombres de Jesús es Emmanuel que significa Dios entre nosotros.</p>
+    <p>En este terremoto y en esta tragedia que vivimos en agosto pasado hemos podido constatar que Dios está entre nosotros ayudándonos a superar la dureza de la tragedia, consolándonos, confortándonos por medio de la fe, de la oración y de la solidaridad que experimentamos y dándonos otra oportunidad de vida y de salvación.</p>
+    <p class="rubrica">(Un momento de silencio. Siguen las oraciones y los gozos).</p>
+  </article>
+
+  <article class="dia" id="dia-6" data-voz>
+    <h3>Día sexto · Hoy ha nacido el Salvador</h3>
+    <p class="fecha">Lunes 21 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Evangelio según san Lucas</p><p>“Y ocurrió que, mientras estaban allí, a ella le llegó el tiempo del parto y dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en la habitación. Había en esa región unos pastores que pasaban la noche en el campo cuidando sus rebaños y vigilando por turnos. Se les apareció un ángel del Señor, y la gloria del Señor los envolvió en su luz. Ellos se llenaron de temor, pero el ángel les dijo: No teman, porque les anuncio una buena noticia que será una gran alegría para todo el pueblo. Hoy, en la ciudad de David, les ha nacido un Salvador, que es el Mesías, el Señor” (2, 6-11). Palabra del Señor.</p></div>
+    <p><span class="cons-t">Consideración:</span> Dios se manifiesta en la pobreza, en la sencillez y en la debilidad de un niño recién nacido. En este día sexto vamos a considerar algo muy profundo que aparece en el Evangelio de san Lucas: la palabra “hoy”. Aparece por primera vez en el pasaje que hemos proclamado esta noche. Luego vuelve a aparecer cuando ya Jesús está mayor y se presenta en la sinagoga de Nazaret, después de leer un pasaje bíblico: “Hoy se cumple esta lectura que acaban de oír” (Lucas 4, 21). De nuevo, en el pasaje de Zaqueo, el mismo Jesús, ante la conversión de este personaje exclama: “Hoy ha llegado la salvación a esta casa, ya que este hombre es también un hijo de Abrahán” (19, 9). Y al final del Evangelio de Lucas, en el relato de la pasión, por cuarta vez, dice Jesús al conocido “buen ladrón” que le pide acordarse de él: “Hoy estarás conmigo en el paraíso” (Lucas 23, 42).</p>
+    <p>También en medio de la tragedia vivida la mayoría gritamos Señor, acuérdate de nosotros. Cada “hoy”, cada “día”, cada “acontecimiento vivido” nos recuerda que Dios dirige la historia por caminos que muchas veces no comprendemos. En Jesús se cumple el acto salvífico definitivo de Dios, la buena noticia de salvación comienza desde la infancia de Jesús. <strong>Dios y cada persona se encuentran en este pasaje de la Navidad. Dios actúa por medio de las situaciones humanas incluidas las historias dolorosas e impactantes.</strong></p>
+    <p>Pidamos en este día sexto de la novena la paz interior que solo da Dios para comprender sus designios.</p>
+    <p class="rubrica">(Un momento de silencio y siguen las oraciones y los gozos).</p>
+  </article>
+
+  <article class="dia" id="dia-7" data-voz>
+    <h3>Día séptimo · Mis ojos han visto tu salvación</h3>
+    <p class="fecha">Martes 22 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Evangelio según san Lucas</p><p>“En Jerusalén había un hombre justo y piadoso llamado Simeón que esperaba el consuelo de Israel y el Espíritu Santo estaba sobre él. El Espíritu le había revelado que no moriría antes de ver al Mesías del Señor. Conducido por el mismo Espíritu, Simeón fue al Templo y, cuando los padres introdujeron a Jesús para hacer por él lo que se acostumbraba según la Ley, Simeón tomó al niño en sus brazos y bendijo a Dios diciendo: Señor, ahora puedes dejar partir a tu servidor en paz, según tu palabra. Porque mis ojos han visto tu salvación” (Lucas 2, 25-30). Palabra del Señor.</p></div>
+    <p><span class="cons-t">Consideración:</span> El Templo y todos los sacrificios quedan purificados con la entrada de Jesús, porque él es la verdadera morada de Dios entre los seres humanos y el único sacrificio aceptable para Dios. El anciano Simeón representa a los profetas de Israel, que esperaban el consuelo de Israel, es decir, la redención por parte de Dios. Este canto, que la Iglesia entona en la última oración del día, llamada completas, es un canto de despedida de todos los profetas de Israel, que dan por cumplida su tarea y pueden retirarse a descansar en paz, porque ha llegado la salvación que ellos anunciaron. El anciano Simeón ha contemplado en el Niño Jesús, la salvación de Dios hecha carne, presente en el tiempo. Dios nos habla pues en la historia personal y comunitaria, si nuestros ojos están atentos y abiertos a su acción salvadora.</p>
+    <p>Nuestros templos en el Valle y en Manizales y Pereira fueron duramente golpeados, muchos permanecen cerrados, otros han sido demolidos. Está en marcha todo un programa de recuperación no solo material sino también pastoral, espiritual, integral. Muchas personas han quedado muy golpeadas a nivel interior por la pérdida de seres queridos y de sus bienes materiales.</p>
+    <p>La Iglesia de Cali, en medio de este duro golpe, continúa su presencia consoladora a través del Banco de Alimentos y brinda también asesoría espiritual a todos aquellos que han sufrido pérdida de familiares y amigos y continúa su misión de evangelizar con el apoyo y la ayuda de todos los feligreses que desean reconstruir la esperanza.</p>
+    <p class="rubrica">(Un momento de silencio. Siguen las oraciones y los gozos).</p>
+  </article>
+
+  <article class="dia" id="dia-8" data-voz>
+    <h3>Día octavo · Francisco, repara mi Iglesia</h3>
+    <p class="fecha">Miércoles 23 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura de la Carta de San Pablo a los Colosenses</p><p>“Que la palabra de Cristo habite en ustedes con toda su riqueza, para que con toda sabiduría se enseñen y aconsejen unos a otros y, con un corazón agradecido, canten a Dios salmos, himnos y cánticos inspirados. Por tanto, todo cuanto hagan o digan, háganlo todo en nombre del Señor Jesús, dando gracias a Dios Padre por medio de él” (3, 16-17). Palabra de Dios.</p></div>
+    <p><span class="cons-t">Consideración:</span> Tanto Tomás de Celano (el biógrafo de san Francisco de Asís), como el gran san Buenaventura (superior general de la comunidad), narran el famoso encuentro de San Francisco en la Capilla de San Damián, donde el Crucifijo habla al santo y le dice: Francisco, repara mi Iglesia, no ves que se cae. Francisco tomó al pie de la letra la voz del Señor e inmediatamente se ocupó de reparar dicha Capilla. Poco a poco comprendió que no se trataba solo de ladrillos sino de una reforma espiritual, evangélica, profunda.</p>
+    <p>La leyenda fue “pintada” por el famoso Giotto que muestra cómo el Papa Inocencio III ve en sueños derrumbándose la Catedral de San Juan de Letrán y Francisco la sostiene. Bella leyenda que hoy, 2026 puede “aplicarse” a la Iglesia Colombiana. Con gran dolor y tristeza hemos visto nuestros templos derrumbados, muchos en el Valle, en Manizales, en Pereira. Será una tarea larga y costosa repararlos, pero será también la oportunidad de construir comunidades creyentes, vivas, esperanzadoras, solidarias.</p>
+    <p>Desde el Concilio Vaticano II (1962-1965), fuimos poco a poco aprendiendo que la Iglesia no son las paredes bellas, grandes o pequeñas, la Iglesia es la comunidad que ora, celebra, vive de la Eucaristía, peregrina en este mundo. Pero también aprendimos la belleza y dignidad de la liturgia, por eso decimos que para Dios lo mejor y en cada Capilla o Templo nos esforzamos por tener imágenes hermosas, ornamentos dignos y bellos, cuidamos la estética de la celebración y del lugar sagrado. Se entienden ahora mejor las exhortaciones del Apóstol Pablo a la Comunidad de Colosas: “Hacerlo todo como conviene a quienes creen en el Señor”. De esa manera se actúa bajo la soberanía del Señor Jesús y se vive en todo la caridad, que perfecciona las relaciones humanas. Francisco “oye” la voz del Crucifijo de San Damián y entrega toda su vida a vivir el Evangelio de una manera plena, total, sin arreglos ni amaños interesados. He ahí el gran reto para nuestra Iglesia Arquidiocesana: reconstruir no solo las paredes sino también reconstruir nuestro sentido de iglesia, de pertenencia, de identidad creyente.</p>
+    <p>Pidamos en este día octavo al gran San Francisco de Asís que nos ayude a ser constructores de una Iglesia viva, celebrante, peregrina hacia el cielo que es nuestra meta verdadera.</p>
+    <p class="rubrica">(Un momento de silencio y luego siguen las oraciones y los gozos).</p>
+  </article>
+
+  <article class="dia" id="dia-9" data-voz>
+    <h3>Día noveno</h3>
+    <p class="fecha">Jueves 24 de diciembre</p>
+    <div class="lectura"><p class="tit">Lectura del Evangelio según san Lucas</p><p>“Y esta será la señal para ustedes: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre. De pronto se unió al ángel una multitud del ejército celestial que alaba a Dios exclamando: Gloria a Dios en las alturas y en la tierra paz a los hombres amados por él” (2, 12-14). Palabra del Señor.</p></div>
+    <p><span class="cons-t">Consideración:</span> Sin duda que esta Navidad será para muchos triste, amarga, faltarán muchos en casa, es más, muchos no tendrán casa para celebrar la navidad. Tal vez comprendamos por fin, en medio de tanto dolor, que las palabras ante toda tragedia sobran, vale más “estar ahí”, como María de Nazaret estuvo “junto a la cruz” de su Hijo.</p>
+    <p>Es más, tal vez aprendemos hoy, en este año 2026, que el lenguaje humano se queda corto ante la realidad de sufrimiento o de alegría. El comercio nos acostumbró, tristemente, a decir “Feliz Navidad”, es lo que llamamos “frase de cajón”, es decir, frase hecha a la medida de una circunstancia. Pero los creyentes decimos otra cosa: decimos Santa Navidad te deseo. Porque el que hoy nace es el hijo de Dios, pobre, humilde, sencillo, en un pesebre ni siquiera en una casa modesta.</p>
+    <p>El hijo de Dios asumió nuestra realidad humana con todo su desamparo y su dolor. Y el canto de los ángeles añade que somos “objeto del amor de Dios”, Dios nos ama, nos quiere, desea lo mejor para cada uno de nosotros. Por eso en esta navidad 2026, con el dolor todavía pegado en nuestros ojos, digamos unos a otros: <strong>Santa Navidad para ti.</strong></p>
+  </article>
+</section>
+
+<section class="blk" id="maria" data-voz>
+  <h2>Oración a la Santísima Virgen María</h2>
+  <p>Soberana María, que por tus grandes virtudes y especialmente por tu humildad, mereciste que todo un Dios te escogiera por madre suya, te suplico que tú misma prepares y dispongas mi alma, y la de todos los que en este tiempo hagan esta novena, para el nacimiento espiritual de tu adorado Hijo.</p>
+  <p>¡Oh dulcísima Madre! Comunícame algo del profundo recogimiento y divina ternura con que aguardaste tú, para que nos hagas menos indignos de verle, amarle y adorarle por toda la eternidad. Amén.</p>
+  <p class="rubrica">(Se reza tres veces el <a href="#basicas">Avemaría</a> y al final un Gloria)</p>
+</section>
+
+<section class="blk" id="jose" data-voz>
+  <h2>Oración a San José</h2>
+  <p>¡Oh Santísimo José, esposo de María y padre putativo de Jesús! Infinitas gracias doy a Dios porque te escogió para tan altos ministerios y te adornó con todos los dones proporcionados a tan excelente grandeza.</p>
+  <p>Te ruego, por el amor que tuviste al Divino Niño, me abraces en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina Esencia le vea y le goce en el Cielo. Amén.</p>
+  <p class="rubrica">(Se reza el <a href="#basicas">Padrenuestro, Avemaría y Gloria</a>)</p>
+</section>
+
+<style>
+.coro{font-weight:700;color:var(--red);border-left:4px solid var(--red);padding-left:.8rem}
+.c2{border-left-style:double;border-left-width:6px}
+.coro small{display:block;font-weight:400;font-size:.75rem;color:var(--soft)}
+.estrofa{margin-bottom:1.2rem}
+.estrofa p{margin:0}
+details{margin:.4rem 0 1.4rem}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--red);font-weight:700}
+</style>
+<section class="blk" id="gozos" data-voz>
+  <h2>Gozos</h2>
+  <p class="nota">Se canta a dos coros: se empieza con “Dulce Jesús mío” y, después de cada estrofa, se alterna con “Ven, ven, ven”.</p>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>¡Oh Sapiencia suma del Dios soberano,<br>que a infantil alcance te rebajas sacro!<br>¡Oh Niño divino, ven para enseñarnos<br>la prudencia que hace verdaderos sabios!</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>¡Oh, Adonaí potente que a Moisés hablando,<br>de Israel al pueblo diste los mandatos!<br>Ah, ven prontamente para rescatarnos,<br>y que un niño débil muestre fuerte brazo.</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>¡Oh raíz sagrada de Jesé que en lo alto<br>presentas al orbe tu fragante nardo!<br>¡Dulcísimo Niño que has sido llamado<br>lirio de los valles, bella flor del campo!</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>¡Llave de David que abre al desterrado<br>las cerradas puertas del regio palacio!<br>¡Sácanos, oh Niño, con tu blanca mano,<br>de la cárcel triste que labró el pecado!</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>¡Oh lumbre de oriente, Sol de eternos rayos,<br>que entre las tinieblas, tu esplendor veamos!<br>Niño tan precioso, dicha del cristiano,<br>luzca la sonrisa de tus dulces labios.</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>Espejo sin mancha, Santo de los santos,<br>sin igual imagen del Dios soberano,<br>borra nuestras culpas, salva al desterrado<br>y en forma de Niño, da al mísero amparo.</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>Rey de las naciones, Emmanuel preclaro,<br>de Israel anhelo, Pastor del rebaño.<br>¡Niño que apacientas, con suave cayado,<br>ya la oveja arisca, ya el cordero manso!</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>¡Ábranse los cielos y llueva de lo alto,<br>bienhechor rocío como riego santo!<br>¡Ven, hermoso Niño, ven, Dios humanado!<br>¡Luce, hermosa estrella! ¡Brota, flor del campo!</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>Ven, que ya María previene sus brazos,<br>do su Niño vean en tiempo cercano.<br>Ven, que ya José, con anhelo sacro,<br>se dispone a hacerse de tu amor sagrario.</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>¡Del débil auxilio, del doliente amparo,<br>consuelo del triste, luz del desterrado!<br>¡Vida de mi vida, mi dueño adorado,<br>mi constante amigo, mi divino hermano!</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+  <div class="estrofa"><p>¡Véante mis ojos, de ti enamorados!<br>¡Bese ya tus plantas! ¡Bese ya tus manos!<br>Prosternado en tierra te tiendo los brazos,<br>y aún más que mis frases, te dice mi llanto.</p></div>
+  <p class="coro c2"><small>Coro 2</small>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven, ven, ven, ven a nuestras almas, Jesús, ven, ven.<br>Ven a nuestras almas, no tardes tanto, no tardes tanto, Jesús, ven, ven.</p>
+  <div class="estrofa"><p>¡Ven, Salvador nuestro, por quien suspiramos;<br>ven a nuestras almas! ¡Ven, no tardes tanto!</p></div>
+  <p class="coro"><small>Coro 1</small>Dulce Jesús mío, mi Niño adorado.<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p>
+</section>
+
+<section class="blk" id="nino" data-voz>
+  <h2>Oración al Niño Jesús</h2>
+  <p>Acuérdate ¡Oh dulcísimo Niño Jesús! que dijiste a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos tus devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: “Todo lo que quieras pedir, pídelo por los méritos de mi infancia, y nada te será negado”.</p>
+  <div class="pausa" role="note" aria-label="Momento de peticiones">
+    <p class="t">⏸ Momento de peticiones</p>
+    <p>Hacemos una pausa. Cada uno presenta al Niño Jesús sus peticiones, en voz alta o en silencio: por la familia, por los enfermos, por las víctimas del terremoto y por todo lo que llevamos en el corazón.</p>
+    <p class="nota">Cuando todos terminen, se continúa con la oración.</p>
+  </div>
+  <p>Llenos de confianza en Ti ¡Oh Jesús, que eres la misma verdad! venimos a exponerte toda nuestra miseria. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada. Concédenos, por los méritos infinitos de tu Encarnación y de tu infancia, la gracia, de la cual necesitamos tanto. Nos entregamos a ti ¡Oh Niño omnipotente! seguros de que no quedará frustrada nuestra esperanza, y de que en virtud de tu divina promesa, acogerás y despacharás favorablemente nuestra súplica. Amén.</p>
+  <p class="rubrica">(<a href="#basicas">Gloria al Padre</a>, tres veces)</p>
+</section>
+
+<style>
+.pausa{margin:1.4rem 0;padding:1.1rem 1.2rem;border:3px dashed var(--red);border-radius:14px;background:var(--card)}
+.pausa .t{font-weight:700;color:var(--red);font-size:1.15rem;margin-bottom:.4rem}
+.pausa p:last-child{margin:0}
+.canto{margin-bottom:1.6rem}
+.canto h3{color:var(--ink)}
+.canto .coro{font-weight:700}
+</style>
+<section class="blk" id="villancicos">
+  <h2>Villancicos</h2>
+
+  <div class="canto" id="v-anton" data-voz>
+    <h3>Antón tiru riru riru</h3>
+    <p class="coro">Antón tiru riru riru<br>Antón tiru riru ra<br>Antón tiru riru riru<br>Antón tiru riru ra.</p>
+    <p>Jesús al pesebre<br>vamos a adorar<br>Jesús al pesebre<br>vamos a adorar.</p>
+    <p>Duérmete niño chiquito<br>que la noche viene ya<br>cierra pronto tus ojitos<br>que el cielo te arrullará.</p>
+    <p class="coro">Antón tiru riru riru…</p>
+  </div>
+
+  <div class="canto" id="v-salve" data-voz>
+    <h3>Salve Reina y Madre</h3>
+    <p class="coro">Salve reina y madre, salve dulce amor,<br>del jardín del cielo la más bella flor.<br>Salve reina y madre, salve dulce amor,<br>del jardín del cielo la más bella flor.</p>
+    <p>En una colina, con la nieve fría<br>reposa la noche la Virgen María,<br>reposa la noche la Virgen María.</p>
+    <p class="coro">Salve reina y madre…</p>
+    <p>La malvada mula, con sus finos dientes<br>le comió la paja al niño inocente,<br>le comió la paja al niño inocente.</p>
+    <p class="coro">Salve reina y madre…</p>
+  </div>
+
+  <div class="canto" id="v-peces" data-voz>
+    <h3>Los peces en el río</h3>
+    <p>La Virgen se está peinando<br>entre cortina y cortina,<br>sus cabellos son de oro<br>y el peine de plata fina.</p>
+    <p class="coro">Pero mira cómo beben los peces en el río,<br>pero mira cómo beben por ver al Dios nacido.<br>Beben y beben y vuelven a beber,<br>los peces en el río por ver al Dios nacer.</p>
+    <p>La Virgen está lavando y tendiendo en el romero,<br>los angelitos cantando y el romero floreciendo.</p>
+    <p class="coro">Pero mira cómo beben…</p>
+    <p>La Virgen está lavando con muy poquito jabón,<br>se le picaron las manos, manos de mi corazón.</p>
+    <p class="coro">Pero mira cómo beben…</p>
+  </div>
+
+  <div class="canto">
+    <h3>Vamos, vamos pastorcitos · El tamborilero</h3>
+    <p class="nota">La letra de estos dos villancicos está en las páginas 32 y 33 del cuadernillo impreso.</p>
+  </div>
+</section>
+
+<section class="blk" id="basicas">
+  <h2>Oraciones básicas</h2>
+  <p class="nota">Por si alguien de la familia las necesita a mano.</p>
+  <details data-voz><summary>Padrenuestro</summary><p>Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.</p></details>
+  <details data-voz><summary>Avemaría</summary><p>Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p></details>
+  <details data-voz><summary>Gloria al Padre</summary><p>Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p></details>
+</section>
+
+<section class="blk" id="prologo">
+  <h2>Prólogo y presentación</h2>
+  <details data-voz>
+    <summary>Prólogo: Un terremoto que suscita la esperanza</summary>
+    <p>El terremoto del 10 de agosto de 2026 nunca será olvidado. Sus secuelas han sido innumerables y en su mayoría indescriptibles, pero sin duda hay un eco que resonó abundantemente no solo durante los días de la catástrofe mientras se adelantaban los trabajos humanitarios de rescate de las víctimas, sino también en los días posteriores en donde tanto las autoridades civiles, como los ciudadanos de a pie y la Iglesia católica, especialmente nuestra arquidiócesis de Cali, nos hemos venido organizando mejor para consolidar las dos grandes obras de reconstrucción: la de las personas que emocionalmente se han visto afectadas por la pérdida de seres queridos y de sus bienes y sueños, y la de los edificios, tanto los residenciales, como los colegios, hospitales, empresas y asilos, etc., como también los templos y capillas que se han visto gravemente afectados.</p>
+    <p>Ese eco fue el de la esperanza. Era la esperanza en que se podrían rescatar personas con vida; era la esperanza en que muchos pudieran ser socorridos y curados de sus heridas; era la esperanza en que se pudieran encontrar los fallecidos desaparecidos; era la esperanza en que juntos íbamos a salir adelante; era la esperanza en que nadie los iba a dejar solos en la empresa del rescate, era la esperanza en que iba a haber muchas manos solidarias que llevaran a los damnificados y rescatistas cobijo, alimentos, agua y protección. Era la esperanza, motivada por la fe, que el Dios de la Vida nos estaba acompañando.</p>
+    <p>Muchos heridos se aferraron principalmente a esta fuerza interior para superar los dolores al estar bajo unos escombros o de poder abrazar a los rescatados y a los fallecidos.</p>
+    <p>Es la esperanza en que lo que vivimos habrá de dar origen a algo nuevo, pues la vida sigue su historia. Y este es el significado del adviento.</p>
+    <p>Una pregunta es clave que resuene en todos, y en estos días de la novena de preparación del nacimiento del Niño Dios quisiera también que fuera tema de diálogo y oración: <strong>¿Qué enseñanzas personales, espirituales, sociales y administrativas, nos ha dejado el terremoto?</strong></p>
+    <p>Por todo esto, hemos querido proponer a los fieles en general estas reflexiones básicas, que sirvan para darle un contexto de esperanza a la realidad que hemos vivido. Reflexión para los que han sido directamente damnificados por el terremoto, pero también para los que por gracia de Dios no “pasaron sino el susto”. Todos, en Cali, debemos sentirnos tocados por el terremoto.</p>
+    <p>Agradezco al Pbro. Germán Martínez Rodas la iniciativa de escribir estas reflexiones.</p>
+    <p>Que el Niño de Belén, que con su nacimiento nos regaló la esperanza de los tiempos nuevos que Él mismo inaugura, nos consuele y anime para seguir siendo esperanza para los que sufren las consecuencias del terremoto.</p>
+    <p>Y que, de la mano de Nuestra Señora de la esperanza, sigamos trabajando por la construcción de Cali y de nuestros templos.</p>
+    <p><strong>+Luis Fernando Rodríguez Velásquez</strong><br>Arzobispo de Cali</p>
+  </details>
+  <details data-voz>
+    <summary>Consideraciones para la Novena de Navidad 2026</summary>
+    <p>“Dios es nuestro refugio y nuestra fuerza, poderoso defensor en el peligro. Por eso no tememos, aunque tiemble la tierra, y los montes se desplomen en el mar” (Salmo 46, 2-3).</p>
+    <p>Alegría y amargura configuran nuestra existencia cotidiana; sin duda que viviremos en esta Navidad 2026 estos dos sentimientos, tal vez con mayor amargura por las víctimas del terremoto del 10 de agosto, por el gran número que perdieron sus viviendas y todavía siguen alojados en casas de familiares o en carpas temporales en una larga espera por solucionar las dificultades. Pero nuestra fe también nos enseña a descubrir la alegría que produce la cercanía de Dios en nuestras vidas, el Dios que se ha hecho carne en Jesús de Nazaret para compartir todas nuestras penas y sufrimientos.</p>
+    <p>Terminando ya el año civil 2026 y el Año Jubilar Franciscano (con motivo de los 800 años del tránsito del Pobrecillo de Asís, año de gracia que termina el 10 de enero del 2027), la celebración de la Novena de Navidad es una bella ocasión para orar, cantar, meditar, esperar siempre en Dios y no perder la paz interior. Narra Tomás de Celano, en las Fuentes Franciscanas, que en la noche de Navidad del año 1223 se reunieron hombres y mujeres para iluminar aquella noche santa y “todos regresaron a sus casas colmados de alegría”. La alegría de saberse amados y queridos por Dios. Pero el gran Francisco de Asís tiene también otra enseñanza profunda para todos nosotros: En el año 1205 el Cristo de San Damián se le apareció y le dijo “Francisco, repara mi Iglesia”.</p>
+    <p>Poco a poco se dio cuenta Francisco que no se trataba de hacer de albañil, sino de dar su contribución a la vida de la Iglesia, amándola y trabajando para que en ella se reflejara cada vez más el rostro de Cristo. <strong>Esas palabras que Cristo dirigió al santo de Asís nos las dirige también a todos nosotros en este año:</strong> Al arzobispo, a los obispos auxiliares, al clero, religiosos, movimientos eclesiales y a todas las personas de buena voluntad, creyentes o no creyentes: <strong>reparemos juntos nuestra iglesia local, no solo los templos afectados, trabajemos juntos por crecer en la fe, por la solidaridad que tan ejemplarmente desde el primer día del 10 de agosto se mostró pronta y eficaz, construyamos comunidades de apoyo, de esperanza, de fe auténtica y verdadera.</strong></p>
+    <p><strong>¿Cómo orar con esta Novena de Navidad?</strong> Como siempre lo hemos hecho: alrededor del pesebre, “signo admirable” (Papa Francisco 2019), con las oraciones tradicionales, los villancicos, el compartir sencillo en torno a cada día. Con las consideraciones que son las breves meditaciones que cada día acompañan la Novena. Y con la mirada fija en Jesús de Nazaret, el Hijo de Dios, el que nos levanta siempre de todo aquello que nos aplasta física o espiritualmente.</p>
+  </details>
+</section>
+
+<style>
+.fechas{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.4rem}
+.fechas li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.8rem;padding:.6rem .8rem;background:var(--card);border-radius:10px;align-items:baseline}
+.fechas b{color:var(--red)}
+footer{padding:2rem 0 3rem;color:var(--soft);font-size:.8rem;border-top:2px solid var(--line)}
+</style>
+<section class="blk" id="calendario">
+  <h2>Año litúrgico 2027</h2>
+  <ul class="fechas">
+    <li><b>3 de enero</b><span>Epifanía del Señor</span></li>
+    <li><b>10 de febrero</b><span>Miércoles de Ceniza: comienza la Cuaresma</span></li>
+    <li><b>26 al 28 de marzo</b><span>Triduo Pascual</span></li>
+    <li><b>28 de marzo</b><span>Domingo de Pascua</span></li>
+    <li><b>16 de mayo</b><span>Pentecostés</span></li>
+    <li><b>25 de julio</b><span>Santiago Apóstol, en domingo: Año Santo Jacobeo</span></li>
+    <li><b>3 al 8 de agosto</b><span>Jornada Mundial de la Juventud en Seúl, Corea del Sur</span></li>
+    <li><b>28 de noviembre</b><span>Primer domingo de Adviento: nuevo año litúrgico</span></li>
+  </ul>
+  <details data-voz>
+    <summary>Texto del anuncio de las fiestas</summary>
+    <p>Terminadas las celebraciones navideñas, en la solemnidad de la Epifanía del Señor (3 de enero), se acostumbra hacer el anuncio de las fiestas religiosas del año que llega.</p>
+    <p>El texto dice así: “La gloria del Señor se ha manifestado entre nosotros, hasta el día de su retorno glorioso. Por eso les anuncio con gozo que así como nos hemos alegrado en estas fiestas de la Navidad, nos alegraremos también en la gran celebración Pascual de la Resurrección de nuestro Salvador”. Así pues, recordemos que en este año 2027, la ejercitación de la Cuaresma, que nos prepara para la Pascua, comenzará el día 10 de febrero, miércoles de ceniza, y del 26 al 28 de marzo, celebraremos con fe el Triduo Pascual de la muerte, sepultura y Resurrección del Señor. El domingo 28 de marzo será la Pascua, la fiesta más grande del año. Y al cabo de cincuenta días, el domingo 16 de mayo, celebraremos la solemnidad de Pentecostés, el don que Jesús resucitado hace a su Iglesia: su Espíritu Santo. Cada domingo nos reuniremos para celebrar la Eucaristía, la pascua semanal, y veneraremos también la memoria de la Virgen María en sus fiestas y advocaciones, y la de tantos hermanos y hermanas santos que nos acompañan en nuestro camino de fe. Y ya al finalizar el año, el domingo 28 de noviembre, iniciaremos un nuevo Año Litúrgico con la celebración del Adviento de nuestro Señor Jesucristo. A Él todo honor y toda gloria por los siglos de los siglos. Amén”.</p>
+    <p>En estos días que nos regalan agendas y planeadores, tomemos nota de estas fiestas que marcan el ritmo de nuestro ser creyentes para que podamos también “planear” nuestra fe, vivirla en profundidad y ser testigos ante el mundo del “tiempo litúrgico”, del “tiempo de Dios”.</p>
+  </details>
+</section>
+
+</main>
+<footer><div class="wrap">Texto de la Novena de Navidad 2026 de la Arquidiócesis de Cali, reflexiones del Pbro. Germán Martínez Rodas. Versión digital para lectura accesible.</div></footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const tams = [18, 20, 22, 25, 28, 32, 36, 40];
+  const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+
+  let t = parseInt(get('nov-t') || '1', 10);
+  if (!(t >= 0 && t < tams.length)) t = 1;
+  const menos = document.getElementById('menos'), mas = document.getElementById('mas');
+  const aplicarT = () => {
+    root.style.setProperty('--fs', tams[t] + 'px');
+    menos.disabled = t === 0; mas.disabled = t === tams.length - 1;
+    set('nov-t', t);
+  };
+  menos.addEventListener('click', () => { if (t > 0) { t--; aplicarT(); } });
+  mas.addEventListener('click', () => { if (t < tams.length - 1) { t++; aplicarT(); } });
+  aplicarT();
+
+  const toggle = (id, cls, key) => {
+    const b = document.getElementById(id);
+    const on = v => { root.classList.toggle(cls, v); b.setAttribute('aria-pressed', v); set(key, v ? '1' : '0'); };
+    on(get(key) === '1');
+    b.addEventListener('click', () => on(!root.classList.contains(cls)));
+  };
+  toggle('contraste', 'hc', 'nov-hc');
+  toggle('espacio', 'amplio', 'nov-sp');
+
+  // Selector de día
+  const botones = [...document.querySelectorAll('#selDias button')];
+  const dias = [...document.querySelectorAll('.dia')];
+  const mostrar = (n, foco) => {
+    dias.forEach(d => d.hidden = d.id !== 'dia-' + n);
+    botones.forEach(b => b.setAttribute('aria-pressed', b.dataset.d == n));
+    set('nov-d', n);
+    if (foco) document.getElementById('dia-' + n).scrollIntoView({ block: 'start' });
+  };
+  botones.forEach(b => b.addEventListener('click', () => mostrar(b.dataset.d, true)));
+  const hoy = new Date();
+  let d = 0;
+  if (hoy.getFullYear() === 2026 && hoy.getMonth() === 11 && hoy.getDate() >= 16 && hoy.getDate() <= 24) {
+    d = hoy.getDate() - 15;
+    document.getElementById('hoyTxt').textContent = 'Hoy corresponde el día ' + d + '. Puedes elegir otro:';
+  }
+  mostrar(d || get('nov-d') || 1, false);
+
+  // Lectura en voz alta
+  const voz = window.speechSynthesis;
+  const callar = document.getElementById('callar');
+  if (voz && window.SpeechSynthesisUtterance) {
+    const esp = () => {
+      const vs = voz.getVoices();
+      return vs.find(v => /es[-_]CO/i.test(v.lang)) || vs.find(v => /es[-_](419|MX|US)/i.test(v.lang)) || vs.find(v => /^es/i.test(v.lang));
+    };
+    document.querySelectorAll('[data-voz]').forEach(sec => {
+      const b = document.createElement('button');
+      b.className = 'leer';
+      b.textContent = '▶ Escuchar';
+      b.setAttribute('aria-label', 'Escuchar esta parte en voz alta');
+      b.addEventListener('click', () => {
+        try {
+          voz.cancel();
+          const det = sec.tagName === 'DETAILS';
+          if (det) sec.open = true;
+          const txt = [...sec.querySelectorAll('h2,h3,p,summary')].map(e => e.innerText).join('. \n');
+          const u = new SpeechSynthesisUtterance(txt);
+          u.lang = 'es-CO'; u.rate = 0.9;
+          const v = esp(); if (v) u.voice = v;
+          u.onend = u.onerror = () => { callar.hidden = true; };
+          voz.speak(u);
+          callar.hidden = false;
+        } catch (e) { callar.hidden = true; }
+      });
+      if (sec.tagName === 'DETAILS') sec.querySelector('summary').after(b);
+      else sec.prepend(b);
+    });
+    callar.addEventListener('click', () => { try { voz.cancel(); } catch (e) {} callar.hidden = true; });
+  }
+}
+</script>
+</body>
+</html>
